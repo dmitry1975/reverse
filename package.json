@@ -17,6 +17,20 @@
     "lights-out"
   ],
   "author": "Mark Rogov",
+  "contributors": [
+    {
+      "name": "Mark Rogov",
+      "email": "mark@ntelligent.ly"
+    },
+    {
+      "name": "Eugene Yamnitski",
+      "email": "eugene@ntelligent.ly"
+    },
+    {
+      "name": "Dmitry Rovnyaguin",
+      "github": "dmitry1975"
+    }
+  ],
   "license": "MIT",
   "dependencies": {
     "@capacitor/core": "^6.0.0",
